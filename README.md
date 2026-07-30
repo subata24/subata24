@@ -71,14 +71,6 @@ simultaneously with conversation memory.
 - MLflow for model tracking and evaluation
 - Fine-tuning LLMs with QLoRA
 - Building AI tools that solve real problems in healthcare
-
----
-
-## 📊 GitHub Stats
-
-![Subata's GitHub stats](https://github-readme-stats.vercel.app/api?username=subata24&show_icons=true&theme=dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=subata24&layout=compact&theme=dark&hide_border=true)
-
 ---
 
 ## 🌐 Connect
