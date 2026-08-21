@@ -1,15 +1,25 @@
 # Hi, I'm Subata 👋
 
-AI Engineering student specializing in LLM-powered applications, 
-RAG pipelines, and full-stack AI systems. I build things that 
-actually deploy — not just notebooks.
+AI Engineering student building LLM-powered applications,
+agentic AI systems, and full-stack backends that actually deploy.
 
 ---
 
 ## 🚀 Live Projects
 
+### 🤖 Company Research & Outreach Agent *(Featured)*
+Agentic AI system that researches companies, evaluates research 
+quality, performs follow-up research when needed, and generates 
+personalized internship outreach emails — fully automated.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/subata24/company-research-outreach-agent)
+
+`LangGraph` `Google Gemini` `TypeScript` `Agentic AI` `Multi-step Reasoning`
+
+---
+
 ### 🏥 MedAI — Clinical AI Discharge Platform
-Transforms hospital discharge summaries into structured care 
+Transforms hospital discharge summaries into structured care
 instructions with automated risk scoring and bilingual support.
 
 [![Live App](https://img.shields.io/badge/Live_App-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://medai-assistant-w6hqdj4lg7gawdpgjrvde2.streamlit.app/)
@@ -21,8 +31,8 @@ instructions with automated risk scoring and bilingual support.
 ---
 
 ### 📄 DocWise — Multi-Document RAG SaaS
-Upload PDFs and chat with them using AI. Every answer cites 
-exactly which document it came from. Supports multiple documents 
+Upload PDFs and chat with them using AI. Every answer cites
+exactly which document it came from. Supports multiple documents
 simultaneously with conversation memory.
 
 [![Live App](https://img.shields.io/badge/Live_App-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://docwise-bhducltoyfasnyehruma6t.streamlit.app/)
@@ -35,11 +45,15 @@ simultaneously with conversation memory.
 
 ## 🛠️ Tech Stack
 
-#### AI & LLM
+#### Agentic AI & LLM
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+
+#### ML & Computer Vision
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
@@ -67,10 +81,19 @@ simultaneously with conversation memory.
 
 ## 🎯 Currently focused on
 
+- LangGraph multi-agent systems and agentic workflows
 - LangChain agents and multi-step AI reasoning
 - MLflow for model tracking and evaluation
 - Fine-tuning LLMs with QLoRA
-- Building AI tools that solve real problems in healthcare
+- Building AI tools that solve real problems
+
+---
+
+## 📊 GitHub Stats
+
+![Subata's GitHub stats](https://github-readme-stats.vercel.app/api?username=subata24&show_icons=true&theme=dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=subata24&layout=compact&theme=dark&hide_border=true)
+
 ---
 
 ## 🌐 Connect
