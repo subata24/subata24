@@ -6,28 +6,27 @@
 
 ## 🧠 About Me
 
-```python
-subata = {
-    "name"       : "Subata Khan",
-    "role"       : ["AI Developer", "LLM Engineer", "Full-Stack AI Builder"],
-    "education"  : "BS Artificial Intelligence — Islamia University of Bahawalpur",
-    "graduating" : "2028",
-    "location"   : "Bahawalpur, Pakistan 🇵🇰",
-    "focus"      : ["LLM Apps", "RAG Pipelines", "Agentic AI", "FastAPI Backends"],
-    "available"  : "Remote | Freelance | Collaborations",
-    "contact"    : "subatakhan2006@gmail.com",
-    "fun_fact"   : "I deploy things before I fully understand them 😄"
-}
-```
+AI Engineering student with a passion for building and deploying
+LLM-powered applications and full-stack AI systems.
+
+I work with Python, FastAPI, LangChain, RAG pipelines, ChromaDB,
+PostgreSQL, and Google Gemini to build AI tools that actually
+ship — not just notebooks or demos.
+
+My focus is on document intelligence, healthcare AI, and agentic
+systems that solve real problems for real users.
+
+Always learning, always building. Open to freelance projects
+and collaborations.
 
 ---
 
 ## 🚀 Live Projects
 
 ### 🤖 Company Research & Outreach Agent *(Featured)*
-Agentic AI system that autonomously researches companies, evaluates 
-research quality, performs follow-up research when needed, and 
-generates personalized internship outreach emails — fully automated 
+Agentic AI system that autonomously researches companies, evaluates
+research quality, performs follow-up research when needed, and
+generates personalized internship outreach emails — fully automated
 end to end using LangGraph multi-agent orchestration.
 
 [![Live App](https://img.shields.io/badge/Live_App-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://company-research-outreach-agent.vercel.app/)
@@ -110,17 +109,6 @@ simultaneously with full conversation memory.
 - MLflow for model tracking and evaluation
 - Fine-tuning LLMs with QLoRA
 - Building AI tools that solve real problems
-
----
-
-## 📊 GitHub Stats
-
-[![Subata's GitHub stats](https://github-readme-stats.vercel.app/api?username=subata24&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&bg_color=0d1117)](https://github.com/subata24)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=subata24&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)](https://github.com/subata24)
-
-## 🏆 GitHub Trophies
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=subata24&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7)](https://github.com/subata24)
 
 ---
 
