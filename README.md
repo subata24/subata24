@@ -33,6 +33,7 @@ end to end using LangGraph multi-agent orchestration.
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/subata24/company-research-outreach-agent)
 
 `LangGraph` `Google Gemini` `TypeScript` `Agentic AI` `Multi-step Reasoning` `Vercel`
+
 ---
 
 ### 📄 DocWise V2 — AI Document Intelligence
@@ -43,6 +44,7 @@ Upload PDFs, DOCX, TXT, Markdown, and PNG files and chat with them using AI. Eve
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/subata24/Docwise-V2)
 
 `FastAPI` `LangChain` `ChromaDB` `PostgreSQL` `HuggingFace` `Google Gemini` `BM25` `Hybrid Search` `Tesseract OCR`
+
 ---
 
 ### 🏥 MedAI — Clinical AI Discharge Platform
