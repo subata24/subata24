@@ -33,7 +33,16 @@ end to end using LangGraph multi-agent orchestration.
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/subata24/company-research-outreach-agent)
 
 `LangGraph` `Google Gemini` `TypeScript` `Agentic AI` `Multi-step Reasoning` `Vercel`
+---
 
+### 📄 DocWise V2 — AI Document Intelligence
+Upload PDFs, DOCX, TXT, Markdown, and PNG files and chat with them using AI. Every answer includes source attribution. Supports multiple documents simultaneously with hybrid search, OCR-powered image text extraction, document comparison, and full conversation memory.
+
+[![Live App](https://img.shields.io/badge/Live_App-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://docwise-v2-7vhmcwwqxucjpdne8rj3c6.streamlit.app/)
+[![API](https://img.shields.io/badge/API_Docs-HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://subata24-docwise-api.hf.space/docs)
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/subata24/Docwise-V2)
+
+`FastAPI` `LangChain` `ChromaDB` `PostgreSQL` `HuggingFace` `Google Gemini` `BM25` `Hybrid Search` `Tesseract OCR`
 ---
 
 ### 🏥 MedAI — Clinical AI Discharge Platform
@@ -48,15 +57,6 @@ instructions with automated risk scoring and bilingual support.
 
 ---
 
-### 📄 DocWise V2 — AI Document Intelligence
-Upload PDFs, DOCX, TXT, Markdown, and PNG files and chat with them using AI. Every answer includes source attribution. Supports multiple documents simultaneously with hybrid search, OCR-powered image text extraction, document comparison, and full conversation memory.
-
-[![Live App](https://img.shields.io/badge/Live_App-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://docwise-v2-7vhmcwwqxucjpdne8rj3c6.streamlit.app/)
-[![API](https://img.shields.io/badge/API_Docs-HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://subata24-docwise-api.hf.space/docs)
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)](https://github.com/subata24/Docwise-V2)
-
-`FastAPI` `LangChain` `ChromaDB` `PostgreSQL` `HuggingFace` `Google Gemini` `BM25` `Hybrid Search` `Tesseract OCR`
----
 
 ## 🛠️ Tech Stack
 
